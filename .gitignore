@@ -1,0 +1,4 @@
+host/libnode/
+host/.cxx/
+build/
+.gradle/
